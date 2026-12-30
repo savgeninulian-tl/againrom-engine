@@ -19,4 +19,5 @@ require (
 	github.com/jfreymuth/pulse v0.1.3 // indirect
 	github.com/pierrec/lz4/v4 v4.1.29 // indirect
 	golang.org/x/sync v0.22.0 // indirect
+	github.com/savgeninulian-tl/againrom-engine
 )
