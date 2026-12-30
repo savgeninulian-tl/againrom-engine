@@ -27,6 +27,6 @@ func main() {
 	}
 	for _, r := range results {
 		fmt.Printf("variant=%-32s dims-ok=%-5v frames=%d frames-with-pcm=%d total-bytes=%d min=%d max=%d err=%v\n",
-			r.Variant, r.DimensionsOK, r.Frames, r.FramesWithPCM, r.TotalBytes, r.MinFrameBytes, r.MaxFrameBytes, r.Err)
+			r.Variant, r.DimensionsOK, r.Frames, r.FramesWithPCM, r.TotalBytes, r.Coefficients, r.Err)
 	}
 }
